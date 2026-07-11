@@ -117,22 +117,6 @@ Application will start on:
 http://localhost:8080
 ```
 
-## 📸 Screenshots
-
-Add your project screenshots here:
-
-```
-screenshots/
-│
-├── home.png
-├── login.png
-├── dashboard.png
-└── course.png
-```
-
-Example:
-
-![Home Page](screenshots/home.png)
 
 ## 🔮 Future Enhancements
 
